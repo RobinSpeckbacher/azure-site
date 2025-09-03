@@ -1,0 +1,27 @@
+# Terraform state
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform working dirs
+.terraform/
+.terraform.lock.hcl
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive outputs
+*.tfvars
+*.tfvars.json
+
+# PowerShell history 
+*.ps1~
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
